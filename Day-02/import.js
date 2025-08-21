@@ -1,4 +1,4 @@
-var a = require('../../Learn_What_Matters/Day-02/export')
+var a = require('./export')
 
  var ans = "Hello World From Import";
 

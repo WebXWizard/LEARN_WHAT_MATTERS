@@ -13,7 +13,7 @@ app.use(function(req, res, next){
 
 /* get( route, function) */
 app.get('/',function (req, res) {
-  res.send('Server Is Created and Hello From Home')
+  res.send('Server Is Created and Hello!! From Home')
 })
 
 app.get('/profile',function (req, res) {
