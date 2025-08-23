@@ -1,10 +1,10 @@
-// Express.js - Learn What Matters : Mastering the Framework
+ Express.js - Learn What Matters : Mastering the Framework
 
 1. Node Vs Express, What is the real Deal ? ✅
-   Node is main thing but we can make server using express bcz it is easy to use
+   Node is main thing which gives power to create server (HTTP) but we can make server using express bcz it is easy to use
 
 2. What is Express.js ? ✅
-   Package available in npm used to create server and use its functionality as Routing, and Behind the scene - HTTP use
+   Package available in npm used to create server and use its functionality as Routing, Server Side Management and Behind the scene - HTTP use
 
 3. Why Express Js ? ✅
    HTTP is difficult to use but express makes this easier
@@ -20,7 +20,7 @@
 
 6. Request and Response ✅
    req - All data related to user requests as like - location, deviceInfo and other things.
-   res - Controls on basis, we send response from server.
+   res - Controls on basis from which we send response from server.
    next - is just a push so that our req moves to next thing which should be executed.
 
 7. Route Parameters ✅

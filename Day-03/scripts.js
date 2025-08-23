@@ -15,13 +15,14 @@ app.use(function(req,res,next){
     console.log("Hello From Middleware 1");
     next();
 });
+
  */
 
 /* EJS Setup */
 
 // Set the view engine to EJS
 app.set('view engine', 'ejs');
-app.use(express.static('../../Learn_What_Matters/Day-03/public/'))
+app.use(express.static('./public'))
 
 /* Routes Creation */
 
